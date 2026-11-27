@@ -1,6 +1,8 @@
 "use client";
 
-import { SiGithub, SiX, SiYoutube } from "@icons-pack/react-simple-icons";
+import SiGithub from "@icons-pack/react-simple-icons/icons/SiGithub";
+import SiX from "@icons-pack/react-simple-icons/icons/SiX";
+import SiYoutube from "@icons-pack/react-simple-icons/icons/SiYoutube";
 import { ExternalLink } from "lucide-react";
 import { motion } from "motion/react";
 import Image from "next/image";
