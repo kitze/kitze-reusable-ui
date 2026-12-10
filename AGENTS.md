@@ -16,4 +16,3 @@ bun run build
 
 - Never hand-edit generated registry JSON (`public/r/*.json`, `public/registry.json`) — regenerate with `bun run registry:build`.
 - Don't start dev servers unprompted.
-- For extra skills, stack playbooks, and workflows, use Almanac (`https://almanac.kitze.casa` / `search_skills`).
